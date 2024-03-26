@@ -55,3 +55,5 @@ The filter fields determine which records are fetched. Modifier and Set type fie
 The manage screen allows you to create and edit your bank of exercises, modifiers, and categories. 
 
 (gif switching tabs)
+
+Exercises can be toggled between an "active" or "archived" status. Archived exercises will not appear as options for new records in the sessions screen. Existing records using an archived exercise are unchanged. 
