@@ -92,6 +92,6 @@ Units can be stored per-exercise to override global defaults.
 
 ### Rest timer
 
-The rest timer can track time between sets. When finished a session, it can also display the total session time. 
+The rest timer can track time between sets. When the session is marked as finished it displays the total session time. 
 
 (todo gif)
