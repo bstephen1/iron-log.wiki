@@ -17,7 +17,7 @@ Sets can use any combination of the following fields:
 
 The field system allows you to easily log sets for nonstandard exercises. Fields are saved per-exercise -- so you only have to set them up once. 
 
-(todo gif of swapping fields)
+![setFields](https://github.com/bstephen1/iron-log/assets/17125707/28dc518b-c4d5-47ad-82c1-f0422a765dd2)
 
 ### Set types
 
@@ -33,19 +33,19 @@ The operator connects the value to the selected set field, and can be one of:
 * total -- the value represents a target value over all sets which they should add up to collectively. 
 * rest -- can only be used with "time" field. The value represents rest time between sets. 
 
-(todo gif swapping set types)
+![setTypes](https://github.com/bstephen1/iron-log/assets/17125707/9c1c0913-4e7e-49ef-a7e3-36a365a01e02)
 
 ### Modifiers
 
 Exercises can be fine tuned further with modifiers. A modifier allows you to keep track of tweaks to an exercise that change it enough to be notable for tracking history. By default, history is only fetched for records using the same exercise with the same active modifiers. 
 
-(todo gif changing modifier updating history)
+![modifier](https://github.com/bstephen1/iron-log/assets/17125707/2142a103-bca4-400d-b48d-362077765cb9)
 
 ### Categories
 
 Exercises can be assigned to one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
 
-(todo gif filtering by category)
+![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d36d2b4a-a41c-4551-bd9a-d916367b3b7d)
 
 ### Notes
 
