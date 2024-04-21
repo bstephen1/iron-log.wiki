@@ -57,22 +57,25 @@ Notes can be stored on a record or an exercise.
 
 Exercise notes will be visible any time that exercise is used. Each note can be given modifier tags to signify if it applies only to certain modifiers. 
 
-(todo gif of exercise notes)
+<img width="320" alt="exercise notes" src="https://github.com/bstephen1/iron-log/assets/17125707/4a4d486f-5c6d-4b55-b65b-c5d88bbf0259">
 
 Record notes are visible for a specific record, and can optionally be given a tag to specify a specific set the note applies to. Notes can also be given the "session" tag to propagate the note to all records in the session. 
 
-(todo gif of record notes)
+<img width="320" alt="record notes" src="https://github.com/bstephen1/iron-log/assets/17125707/d61ab1ab-54e4-4f05-808b-f02e47405004">
 
-### Special attributes
+### Split weight
 
-Iron Log supports the following attributes which can be toggled for any exercise: 
-* Bodyweight: a bodyweight exercise involves work done involving your own bodyweight (eg, pullups). This attribute allows you to track plate weight (added weight) and total weight (plate weight + bodyweight). 
+Exercises and modifiers can be given a weight value which will automatically be added to the weight for each set. This will split the weight field into plate weight (PW) and total weight (TW), which can both be edited independently and will update each other if one is changed. This can be helpful when using specialty equipment with a nonstandard weight. A specialty 25kg barbell can be given a 5kg weight so all PW numbers match a standard 20kg barbell. 
 
-(todo gif showing set header plate/total weight label)
+Additionally, any exercise can be marked as a bodyweight exercise. This will add your latest bodyweight value to the total weight.  
 
-* Unilateral: exercises that are only done one side at a time, so it may be that one side is weaker than the other. This attribute allows you to easily specify a side (left/right/both) when performing a set. 
+![image](https://github.com/bstephen1/iron-log/assets/17125707/8abd82b5-15bb-4c97-be2d-9f642d13df6b)
 
-(todo gif unilateral)
+### Unilateral exercises
+
+Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. 
+
+<img width="320" alt="unilateral" src="https://github.com/bstephen1/iron-log/assets/17125707/177fea2a-2161-42ab-8010-c244d5d6b743">
 
 ### Weigh-ins
 
@@ -80,22 +83,16 @@ Weigh-ins can be classified as either official or unofficial.
 * Official: used to track bodyweight accurately. Typically these weigh-ins are performed at the same time of day under similar conditions, to minimize day to day variability.
 * Unofficial: can be used to measure weight at the gym when performing a bodyweight exercise, to get a more accurate measure of the exact bodyweight at the time the exercise was done. 
 
-(todo gif)
-
-### Equipment weight
-
-Exercises can be assigned a weight that is automatically added to the total weight. Modifiers can also be assigned a weight that will be added if the modifier is used. 
-
-(todo gif adding modifier)
+![image](https://github.com/bstephen1/iron-log/assets/17125707/3dc273a0-6e9d-4ccc-a54c-70b34550d82e)
 
 ### Units
 
-Units can be stored per-exercise to override global defaults.
+Units can be stored per-exercise to override global defaults. Changing units for an exercise will only affect that exercise. 
 
-(todo gif changing units)
+<img width="320" alt="units" src="https://github.com/bstephen1/iron-log/assets/17125707/7cf281de-238b-42e8-a4b0-f38c20965e0f">
 
 ### Rest timer
 
 The rest timer can track time between sets. When the session is marked as finished it displays the total session time. 
 
-(todo gif)
+<img width="320" alt="rest timer" src="https://github.com/bstephen1/iron-log/assets/17125707/38c012a0-c892-4498-a2c4-10f0f68e589c">
