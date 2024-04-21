@@ -2,7 +2,9 @@
 
 Iron Log is a robust training log app that allows you to create a personalized workout plan tailored to your unique goals. Iron Log is designed to be flexible enough to be able to replace a paper journal, with all the added enhancements of technology to track progress over time.
 
+
 ## Features
+
 
 ### Sets
 
@@ -18,6 +20,7 @@ Sets can use any combination of the following fields:
 The field system allows you to easily log sets for nonstandard exercises. Fields are saved per-exercise -- so you only have to set them up once. 
 
 ![setFields](https://github.com/bstephen1/iron-log/assets/17125707/28dc518b-c4d5-47ad-82c1-f0422a765dd2)
+
 
 ### Set types
 
@@ -35,21 +38,25 @@ The operator connects the value to the selected set field, and can be one of:
 
 ![setTypes](https://github.com/bstephen1/iron-log/assets/17125707/9c1c0913-4e7e-49ef-a7e3-36a365a01e02)
 
+
 ### Modifiers
 
 Exercises can be fine tuned further with modifiers. A modifier allows you to keep track of tweaks to an exercise that change it enough to be notable for tracking history. By default, history is only fetched for records using the same exercise with the same active modifiers. 
 
 ![modifier](https://github.com/bstephen1/iron-log/assets/17125707/2142a103-bca4-400d-b48d-362077765cb9)
 
+
 ### History
 
 History is automatically displayed for each record. The history will match records with the same exercise name, set type, and modifiers. For more detailed history searches and graphs there is a dedicated [history page](https://github.com/bstephen1/iron-log/wiki/Screens#history).
+
 
 ### Categories
 
 Exercises can be assigned to one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
 
 ![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d36d2b4a-a41c-4551-bd9a-d916367b3b7d)
+
 
 ### Notes
 
@@ -63,6 +70,7 @@ Record notes are visible for a specific record, and can optionally be given a ta
 
 <img width="320" alt="record notes" src="https://github.com/bstephen1/iron-log/assets/17125707/d61ab1ab-54e4-4f05-808b-f02e47405004">
 
+
 ### Split weight
 
 Exercises and modifiers can be given a weight value which will automatically be added to the weight for each set. This will split the weight field into plate weight (PW) and total weight (TW), which can both be edited independently and will update each other if one is changed. This can be helpful when using specialty equipment with a nonstandard weight. A specialty 25kg barbell can be given a 5kg weight so all PW numbers match a standard 20kg barbell. 
@@ -71,11 +79,13 @@ Additionally, any exercise can be marked as a bodyweight exercise. This will add
 
 ![image](https://github.com/bstephen1/iron-log/assets/17125707/8abd82b5-15bb-4c97-be2d-9f642d13df6b)
 
+
 ### Unilateral exercises
 
 Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. 
 
 <img width="320" alt="unilateral" src="https://github.com/bstephen1/iron-log/assets/17125707/177fea2a-2161-42ab-8010-c244d5d6b743">
+
 
 ### Weigh-ins
 
@@ -85,11 +95,13 @@ Weigh-ins can be classified as either official or unofficial.
 
 ![image](https://github.com/bstephen1/iron-log/assets/17125707/3dc273a0-6e9d-4ccc-a54c-70b34550d82e)
 
+
 ### Units
 
 Units can be stored per-exercise to override global defaults. Changing units for an exercise will only affect that exercise. 
 
 <img width="320" alt="units" src="https://github.com/bstephen1/iron-log/assets/17125707/7cf281de-238b-42e8-a4b0-f38c20965e0f">
+
 
 ### Rest timer
 
