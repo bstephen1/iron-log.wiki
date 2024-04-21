@@ -2,10 +2,10 @@
 
 The session screen is where you log your exercises for the day. The screen is divided into a title area and a record card area. 
 
+
 ### Title area
 
 ![Title area](https://github.com/bstephen1/iron-log/assets/17125707/9ec81590-5eec-4fbc-83ea-8d4d24d72d24)
-
 
 The title area has the following features:
 * date selector: switch to a session on a different day. Previous sessions are marked with a badge icon. 
@@ -16,6 +16,7 @@ The title area has the following features:
   * stop: resets rest timer to initial state
   * finish: stops timer and shows total session time (sum of all rest times combined)
 * kg / lbs converter  
+
 
 ### Record cards
 
@@ -31,14 +32,15 @@ Each record card has the following actions available in the action bar of the ca
 * move left / right: swaps the current card one position to the left / right
 * delete 
 
+
 # History
 
 The history screen allows you to query your past session data to retrieve previous records, and display the data in a graph. 
 
+
 ### Query filter
 
 The filter fields determine which records are fetched. 
-
 
 ![Query filter](https://github.com/bstephen1/iron-log/assets/17125707/363c2e40-73c3-4ce3-95f3-aff037c1f7b1)
 
