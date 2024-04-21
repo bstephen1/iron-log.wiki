@@ -41,6 +41,10 @@ Exercises can be fine tuned further with modifiers. A modifier allows you to kee
 
 ![modifier](https://github.com/bstephen1/iron-log/assets/17125707/2142a103-bca4-400d-b48d-362077765cb9)
 
+### History
+
+History is automatically displayed for each record. The history will match records with the same exercise name, set type, and modifiers. For more detailed history searches and graphs there is a dedicated history page.
+
 ### Categories
 
 Exercises can be assigned to one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
