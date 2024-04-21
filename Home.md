@@ -43,7 +43,7 @@ Exercises can be fine tuned further with modifiers. A modifier allows you to kee
 
 ### History
 
-History is automatically displayed for each record. The history will match records with the same exercise name, set type, and modifiers. For more detailed history searches and graphs there is a dedicated history page.
+History is automatically displayed for each record. The history will match records with the same exercise name, set type, and modifiers. For more detailed history searches and graphs there is a dedicated [history page](https://github.com/bstephen1/iron-log/wiki/Screens#history).
 
 ### Categories
 
