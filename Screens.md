@@ -20,17 +20,23 @@ The title area has the following features:
 
 ### Record cards
 
-(todo gif scrolling)
+A record card represents a single exercise performed for one or more sets. Records are grouped together as a horizontal slider. A new record can be added by sliding to the rightmost record and selecting an exercise to add. 
 
-A record card represents a single exercise performed for one or more sets. Each record will automatically fetch history for previous records that match the same exercise + set type + active modifiers. Records are grouped together as a horizontal slider. A new record can be added by sliding to the rightmost record and selecting an exercise to add. 
+![image](https://github.com/bstephen1/iron-log/assets/17125707/4e3f1fe6-e5f0-4a72-8b2d-85f0fbaf724c)
 
-Each record card has the following actions available in the action bar of the card: 
+Each record will automatically fetch history for previous records that match the same exercise + set type + active modifiers. 
+
+![image](https://github.com/bstephen1/iron-log/assets/17125707/6f0c3fdc-2ed4-4d19-a1df-0d5ffa9f76a0)
+
+Each record card has the following actions available in the action bar of the card:
 * record notes
 * exercise notes
 * change units
 * manage exercise: go to the manage screen for the current exercise
 * move left / right: swaps the current card one position to the left / right
 * delete 
+
+![image](https://github.com/bstephen1/iron-log/assets/17125707/08e322ec-e9cd-4aaa-8777-568d4dd555c1)
 
 
 # History
@@ -59,13 +65,47 @@ Modifier and Set type fields have additional filtering options that can be acces
 * clothing offset: only enabled when "use unofficial weigh-ins" is on. Unofficial weights are subtracted by this number to better approximate official weigh-ins. 
 * Record display: determine how the data from all the sets in a record is condensed into a single value to display as a point on the graph. 
 
-(todo gif)
+![image](https://github.com/bstephen1/iron-log/assets/17125707/8959e7ea-621e-4b79-a2e3-e500c1120781)
 
 
 # Manage
 
 The manage screen allows you to create and edit your bank of exercises, modifiers, and categories. 
 
-(todo gif switching tabs)
 
-Exercises can be toggled between an "active" or "archived" status. Archived exercises will not appear as options for new records in the sessions screen. Existing records using an archived exercise are unchanged. 
+### Exercises
+
+<img width="320" alt="manage top" src="https://github.com/bstephen1/iron-log/assets/17125707/d55ac499-edc6-4454-ae28-1b55a235be39">
+
+* name: all exercises must have a unique name
+* status: toggle between "active" or "archived" status. Archived exercises will not appear as options for new records in the sessions screen. Existing records using an archived exercise are unchanged.
+* equipment weight: (optional) if provided, the exercise will use [split weight](https://github.com/bstephen1/iron-log/wiki#split-weight) if it is not already, and the equipment weight will be added to the total weight.
+* categories: an exercise may have one or more categories
+* modifiers: any possible modifiers for this exercise 
+
+<img width="320" alt="manage bottom" src="https://github.com/bstephen1/iron-log/assets/17125707/76fc1381-055c-4d91-a25b-a2e5f109cafb">
+
+* attributes: control whether this exercise is considered bodyweight / unilateral
+* notes: manage exercise notes
+* actions: a list of actions available to perform on this exercise
+
+<img width="320" alt="manage usage" src="https://github.com/bstephen1/iron-log/assets/17125707/1a22643a-cfe7-48ba-8f34-8ed50b28b29b">
+
+The usage button shows the 10 most recent usages for this exercise. Each date can be clicked to route directly to that session. If an exercise has any usage, it cannot be deleted.
+
+
+### Modifiers
+
+Modifiers follow the same pattern as exercises. The only unique field they have is "exercises". 
+
+<img width="320" alt="manage modifier" src="https://github.com/bstephen1/iron-log/assets/17125707/602af773-86fc-4e04-8076-8f8e71516392">
+
+* exercises: manage which exercises the modifier belongs to. Adding an exercise here is equivalent to switching to the exercise tab and adding this modifier to the exercise. A modifier can only be deleted if this field is empty.
+
+
+### Categories
+
+Categories are the same as modifiers except they don't have a field for equipment weight.
+
+<img width="320" alt="manage category" src="https://github.com/bstephen1/iron-log/assets/17125707/8ed816d3-8f11-4fe1-992f-6d4b356aac0c">
+
