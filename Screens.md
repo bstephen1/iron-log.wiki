@@ -63,7 +63,7 @@ Modifier and Set type fields have additional filtering options that can be acces
 * Use unofficial weigh-ins: include unofficial weigh-ins with bodyweight data. Disabled if "show bodyweight" is off. 
 * Use smoothed line: smooths the graph's line 
 * clothing offset: only enabled when "use unofficial weigh-ins" is on. Unofficial weights are subtracted by this number to better approximate official weigh-ins. 
-* Record display: determine how the data from all the sets in a record is condensed into a single value to display as a point on the graph. 
+* Record display: each point on the graph represents an exercise record, which can have multiple sets. The record display determines how the data from all the sets in a record is condensed into a single value to display as a point on the graph. 
 
 ![image](https://github.com/bstephen1/iron-log/assets/17125707/8959e7ea-621e-4b79-a2e3-e500c1120781)
 
@@ -105,7 +105,7 @@ Modifiers follow the same pattern as exercises. The only unique field they have 
 
 ### Categories
 
-Categories are the same as modifiers except they don't have a field for equipment weight.
+Categories look the same as modifiers except they don't have a field for equipment weight.
 
 <img width="320" alt="manage category" src="https://github.com/bstephen1/iron-log/assets/17125707/8ed816d3-8f11-4fe1-992f-6d4b356aac0c">
 
