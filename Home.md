@@ -41,19 +41,21 @@ The operator connects the value to the selected set field, and can be one of:
 
 ### Modifiers
 
-Exercises can be fine tuned further with modifiers. A modifier allows you to keep track of tweaks to an exercise that change it enough to be notable for tracking history. By default, history is only fetched for records using the same exercise with the same active modifiers. 
+Exercises can be fine tuned further with modifiers. A modifier allows you to keep track of tweaks to an exercise that change it enough to be notable for tracking history.
 
 ![modifier](https://github.com/bstephen1/iron-log/assets/17125707/2142a103-bca4-400d-b48d-362077765cb9)
 
 
 ### History
 
-History is automatically displayed for each record. The history will match records with the same exercise name, set type, and modifiers. For more detailed history searches and graphs there is a dedicated [history page](https://github.com/bstephen1/iron-log/wiki/Screens#history).
+History is automatically displayed for each exercise record. Previous records with the same exercise name, set type, and modifiers are fetched. The history record displays recorded sets and any notes. For more detailed history searches and graphs there is a dedicated [history page](https://github.com/bstephen1/iron-log/wiki/Screens#history).
+
+<img width="320" alt="record notes" src="https://github.com/bstephen1/iron-log/assets/17125707/1fa02c06-6e2d-4b00-a85d-f323e60641f1">
 
 
 ### Categories
 
-Exercises can be assigned to one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
+Exercises can be assigned one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
 
 ![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d36d2b4a-a41c-4551-bd9a-d916367b3b7d)
 
@@ -66,7 +68,7 @@ Exercise notes will be visible any time that exercise is used. Each note can be 
 
 <img width="320" alt="exercise notes" src="https://github.com/bstephen1/iron-log/assets/17125707/4a4d486f-5c6d-4b55-b65b-c5d88bbf0259">
 
-Record notes are visible for a specific record, and can optionally be given a tag to specify a specific set the note applies to. Notes can also be given the "session" tag to propagate the note to all records in the session. 
+Record notes are visible for a specific record, and can optionally be given a tag to mark a specific set the note applies to. Notes can also be given the "session" tag to propagate the note to all records in the session. 
 
 <img width="320" alt="record notes" src="https://github.com/bstephen1/iron-log/assets/17125707/d61ab1ab-54e4-4f05-808b-f02e47405004">
 
@@ -82,7 +84,7 @@ Additionally, any exercise can be marked as a bodyweight exercise. This will add
 
 ### Unilateral exercises
 
-Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. 
+Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. When the side is set to L or R, adding a new set will switch to the other side automatically. 
 
 <img width="320" alt="unilateral" src="https://github.com/bstephen1/iron-log/assets/17125707/177fea2a-2161-42ab-8010-c244d5d6b743">
 
