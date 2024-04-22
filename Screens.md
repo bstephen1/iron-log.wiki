@@ -10,11 +10,7 @@ The session screen is where you log your exercises for the day. The screen is di
 The title area has the following features:
 * date selector: switch to a session on a different day. Previous sessions are marked with a badge icon. 
 * bodyweight input: view latest weigh-in data. This value is used in any bodyweight exercises. You can also perform a weigh-in by editing the value (or re-confirming the same value if your weight has not changed).
-* rest timer: The rest timer begins counting as soon as "start rest timer" is clicked, and has the following features:
-  * pause 
-  * reset: resets stopwatch
-  * stop: resets rest timer to initial state
-  * finish: stops timer and shows total session time (sum of all rest times combined)
+* rest timer: The [rest timer](https://github.com/bstephen1/iron-log/wiki#rest-timer) begins counting when "start rest timer" is clicked.
 * kg / lbs converter  
 
 
