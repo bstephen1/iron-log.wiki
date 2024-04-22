@@ -9,7 +9,7 @@ The session screen is where you log your exercises for the day. The screen is di
 
 The title area has the following features:
 * date selector: switch to a session on a different day. Previous sessions are marked with a badge icon. 
-* bodyweight input: view latest weigh-in data. This value is used in any bodyweight exercises. You can also perform a weigh-in by editing the value (or re-confirming the same value if your weight has not changed).
+* bodyweight input: view latest [weigh-in](https://github.com/bstephen1/iron-log/wiki#weigh-ins) data. This value is used in any bodyweight exercises. You can also perform a weigh-in by editing the value (or re-confirming the same value if your weight has not changed).
 * rest timer: The [rest timer](https://github.com/bstephen1/iron-log/wiki#rest-timer) begins counting when "start rest timer" is clicked.
 * kg / lbs converter  
 
@@ -25,10 +25,10 @@ Each record will automatically fetch history for previous records that match the
 ![image](https://github.com/bstephen1/iron-log/assets/17125707/6f0c3fdc-2ed4-4d19-a1df-0d5ffa9f76a0)
 
 Each record card has the following actions available in the action bar of the card:
-* record notes
-* exercise notes
-* change units
-* manage exercise: go to the manage screen for the current exercise
+* [record notes](https://github.com/bstephen1/iron-log/wiki#notes)
+* [exercise notes](https://github.com/bstephen1/iron-log/wiki#notes)
+* [change units](https://github.com/bstephen1/iron-log/wiki#units)
+* manage exercise: go to the [manage screen](https://github.com/bstephen1/iron-log/wiki/Screens#manage) for the current exercise
 * move left / right: swaps the current card one position to the left / right
 * delete 
 
@@ -77,7 +77,7 @@ The manage screen allows you to create and edit your bank of exercises, modifier
 * status: toggle between "active" or "archived" status. Archived exercises will not appear as options for new records in the sessions screen. Existing records using an archived exercise are unchanged.
 * equipment weight: (optional) if provided, the exercise will use [split weight](https://github.com/bstephen1/iron-log/wiki#split-weight) if it is not already, and the equipment weight will be added to the total weight.
 * categories: an exercise may have one or more categories
-* modifiers: any possible modifiers for this exercise 
+* modifiers: manage the set of modifiers for this exercise. This defines which modifiers are possible to select from in exercise records when using this exercise. 
 
 <img width="320" alt="manage bottom" src="https://github.com/bstephen1/iron-log/assets/17125707/76fc1381-055c-4d91-a25b-a2e5f109cafb">
 
