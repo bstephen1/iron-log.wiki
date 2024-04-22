@@ -26,14 +26,14 @@ The field system allows you to easily log sets for nonstandard exercises. Fields
 
 Each exercise record in a session can be assigned a set type representing the goal of each set, allowing you to track your history of that exercise with that same type. 
 
-Set types are built using the form "operator + value + field", and are designed to be readable in natural language as-is. Eg, "exactly 5 reps", "between 8 and 12 reps", "at least 20 minutes". 
+Set types are built using the form "operator + value + field", and are designed to be readable in natural language as-is. Eg, "exactly 5 reps", "between 8 and 12 reps", "at least 20 minutes". Set types are not hard limits, but rather a designator for what the goal of the set is. If your set type is "exactly 5 reps" but you fail the last rep, you can just enter 4 reps for the set instead.
 
-The operator connects the value to the selected set field, and can be one of: 
+The operator can be one of: 
 * exactly -- each set equals the value
 * at most -- each set is at most the value
 * at least -- each set is at least the value
 * between -- changes the value to a min and a max. Each set is intended to be within this range.
-* total -- the value represents a target value over all sets which they should add up to collectively. 
+* total -- the value represents a target value that all sets combined should collectively add up to. The remaining amount needed to reach the target value based on the current set data will also be displayed. Eg, if the target is 20 and you've done sets of 5, 4, and 3, it will show "8 remaining".
 * rest -- can only be used with "time" field. The value represents rest time between sets. 
 
 ![setTypes](https://github.com/bstephen1/iron-log/assets/17125707/9c1c0913-4e7e-49ef-a7e3-36a365a01e02)
@@ -84,7 +84,7 @@ Additionally, any exercise can be marked as a bodyweight exercise. This will add
 
 ### Unilateral exercises
 
-Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. When the side is set to L or R, adding a new set will switch to the other side automatically. 
+Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. When the side is set to L or R, adding a new set will switch to the other side automatically. The side does not have to alternate however -- you can log multiple L or R sides in a row.
 
 <img width="320" alt="unilateral" src="https://github.com/bstephen1/iron-log/assets/17125707/177fea2a-2161-42ab-8010-c244d5d6b743">
 
