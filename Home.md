@@ -107,6 +107,10 @@ Units can be stored per-exercise to override global defaults. Changing units for
 
 ### Rest timer
 
-The rest timer can track time between sets. When the session is marked as finished it displays the total session time. 
+The rest timer can track rest time between sets, and the total session time. The timer has the following features:
+  * pause 
+  * reset: resets time
+  * stop: resets the timer and turns it off. This will also reset the total session time. 
+  * finish: stops timer and shows total session time (sum of all rest times combined)
 
 <img width="320" alt="rest timer" src="https://github.com/bstephen1/iron-log/assets/17125707/38c012a0-c892-4498-a2c4-10f0f68e589c">
