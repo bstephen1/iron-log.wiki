@@ -55,7 +55,7 @@ History is automatically displayed for each exercise record. Previous records wi
 
 ### Categories
 
-Exercises can be assigned one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". 
+Exercises can be assigned one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". Categories can be organized freely in whatever way makes the most sense for you. 
 
 ![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d36d2b4a-a41c-4551-bd9a-d916367b3b7d)
 
@@ -66,7 +66,7 @@ Notes can be stored on a record or an exercise.
 
 Exercise notes will be visible any time that exercise is used. Each note can be given modifier tags to signify if it applies only to certain modifiers. 
 
-<img width="320" alt="exercise notes" src="https://github.com/bstephen1/iron-log/assets/17125707/47330fb7-3c87-4050-a432-09971daf4dd7">
+<img width="320" alt="exercise notes" src="https://github.com/bstephen1/iron-log/assets/17125707/b007f889-bbf6-49b3-b308-f49d569d760c">
 
 
 Record notes are visible for a specific record, and can optionally be given a tag to mark a specific set the note applies to. Notes can also be given the "session" tag to propagate the note to all records in the session. 
@@ -85,7 +85,7 @@ Additionally, any exercise can be marked as a bodyweight exercise. This will add
 
 ### Unilateral exercises
 
-Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. When the side is set to L or R, adding a new set will switch to the other side automatically. The side does not have to alternate however -- you can log multiple L or R sides in a row.
+Exercises that are only done one side at a time can be marked as unilateral. This allows you to easily specify a side (left/right/both) when performing a set. When the side is set to L or R, adding a new set will switch to the other side automatically. The side does not have to alternate, however -- you can log multiple L or R sides in a row.
 
 <img width="320" alt="unilateral" src="https://github.com/bstephen1/iron-log/assets/17125707/177fea2a-2161-42ab-8010-c244d5d6b743">
 
@@ -110,7 +110,7 @@ Units can be stored per-exercise to override global defaults. Changing units for
 
 The rest timer can track rest time between sets, and the total session time. The timer has the following features:
   * pause 
-  * reset: resets time
+  * reset: resets rest time to zero
   * stop: resets the timer and turns it off. This will also reset the total session time. 
   * finish: stops timer and shows total session time (sum of all rest times combined)
 
