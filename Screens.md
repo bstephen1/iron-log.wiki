@@ -18,11 +18,11 @@ The title area has the following features:
 
 A record card represents a single exercise performed for one or more sets. Records are grouped together as a horizontal slider. A new record can be added by sliding to the rightmost record and selecting an exercise to add. 
 
-![image](https://github.com/bstephen1/iron-log/assets/17125707/4e3f1fe6-e5f0-4a72-8b2d-85f0fbaf724c)
+![swipe record cards](https://github.com/bstephen1/iron-log/assets/17125707/4e3f1fe6-e5f0-4a72-8b2d-85f0fbaf724c)
 
-Each record will automatically fetch history for previous records that match the same exercise + set type + active modifiers. 
+Each record will automatically fetch history for previous records that match the same exercise + set type + active modifiers. Clicking on the date will route to that session. 
 
-![image](https://github.com/bstephen1/iron-log/assets/17125707/6f0c3fdc-2ed4-4d19-a1df-0d5ffa9f76a0)
+![fetch history](https://github.com/bstephen1/iron-log/assets/17125707/6f0c3fdc-2ed4-4d19-a1df-0d5ffa9f76a0)
 
 Each record card has the following actions available in the action bar of the card:
 * [record notes](https://github.com/bstephen1/iron-log/wiki#notes)
@@ -32,7 +32,7 @@ Each record card has the following actions available in the action bar of the ca
 * move left / right: swaps the current card one position to the left / right
 * delete 
 
-![image](https://github.com/bstephen1/iron-log/assets/17125707/08e322ec-e9cd-4aaa-8777-568d4dd555c1)
+![card actions](https://github.com/bstephen1/iron-log/assets/17125707/08e322ec-e9cd-4aaa-8777-568d4dd555c1)
 
 
 # History
@@ -50,6 +50,11 @@ Modifier and Set type fields have additional filtering options that can be acces
 
 ![Modifier options](https://github.com/bstephen1/iron-log/assets/17125707/73dd2f6b-cba7-4453-ac9a-87f0a3701a5c)
 
+### History cards
+
+In addition to the graph, history is displayed in the familiar card form. Like with record cards, clicking the date will route to that session. 
+
+<img width="320" alt="history cards" src="https://github.com/bstephen1/iron-log/assets/17125707/a947948a-612f-4007-ba73-19f95da1d608">
 
 ### Graph options
 
@@ -61,7 +66,7 @@ Modifier and Set type fields have additional filtering options that can be acces
 * clothing offset: only enabled when "use unofficial weigh-ins" is on. Unofficial weights are subtracted by this number to better approximate official weigh-ins. 
 * Record display: each point on the graph represents an exercise record, which can have multiple sets. The record display determines how the data from all the sets in a record is condensed into a single value to display as a point on the graph. 
 
-![image](https://github.com/bstephen1/iron-log/assets/17125707/8959e7ea-621e-4b79-a2e3-e500c1120781)
+![record display](https://github.com/bstephen1/iron-log/assets/17125707/8959e7ea-621e-4b79-a2e3-e500c1120781)
 
 
 # Manage
