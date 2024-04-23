@@ -108,7 +108,7 @@ Units can be stored per-exercise to override global defaults. Changing units for
 
 ### Rest timer
 
-The rest timer can track rest time between sets, and the total session time. The timer has the following features:
+The rest timer can track rest time between sets, and the total session time. The timer has the following functions:
   * pause 
   * reset: resets rest time to zero
   * stop: resets the timer and turns it off. This will also reset the total session time. 
