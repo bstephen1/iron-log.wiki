@@ -55,9 +55,9 @@ History is automatically displayed for each exercise record. Previous records wi
 
 ### Categories
 
-Exercises can be assigned one or more user-defined categories to aid in grouping them, such as "hamstrings" or "squat variation". Categories can be organized freely in whatever way makes the most sense for you. 
+Exercises can be assigned one or more categories to aid in grouping them. Categories can be defined freely in whatever way makes the most sense for you. 
 
-![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d36d2b4a-a41c-4551-bd9a-d916367b3b7d)
+![categoryFilter](https://github.com/bstephen1/iron-log/assets/17125707/d373b744-a586-45ff-90c7-9cf84755d5d5)
 
 
 ### Notes
