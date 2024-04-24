@@ -32,7 +32,7 @@ Each record card has the following actions available in the action bar of the ca
 * move left / right: swaps the current card one position to the left / right
 * delete 
 
-![card actions](https://github.com/bstephen1/iron-log/assets/17125707/08e322ec-e9cd-4aaa-8777-568d4dd555c1)
+![card actions](https://github.com/bstephen1/iron-log/assets/17125707/8714322b-8eca-47b9-b5ef-8f2e0faba186)
 
 
 # History
