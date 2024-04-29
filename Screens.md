@@ -22,7 +22,8 @@ A record card represents a single exercise performed for one or more sets. Recor
 
 Each record will automatically fetch history for previous records that match the same exercise + set type + active modifiers. Clicking on the date will route to that session. 
 
-![fetch history](https://github.com/bstephen1/iron-log/assets/17125707/6f0c3fdc-2ed4-4d19-a1df-0d5ffa9f76a0)
+![fetch history](https://github.com/bstephen1/iron-log/assets/17125707/d9d36014-a81d-41eb-9ab1-385c5092a3d1)
+
 
 Each record card has the following actions available in the action bar of the card:
 * [record notes](https://github.com/bstephen1/iron-log/wiki#notes)
@@ -36,6 +37,7 @@ Each record card has the following actions available in the action bar of the ca
 
 
 # History
+
 
 The history screen allows you to query your past session data to retrieve previous records, and display the data in a graph. 
 
