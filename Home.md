@@ -36,7 +36,8 @@ The operator can be one of:
 * total -- the value represents a target value that all sets combined should collectively add up to. The remaining amount needed to reach the target value based on the current set data will also be displayed. Eg, if the target is 20 and you've done sets of 5, 4, and 3, it will show "8 remaining".
 * rest -- can only be used with "time" field. The value represents rest time between sets. 
 
-![setTypes](https://github.com/bstephen1/iron-log/assets/17125707/9c1c0913-4e7e-49ef-a7e3-36a365a01e02)
+![setTypes](https://github.com/bstephen1/iron-log/assets/17125707/e4c6ecb4-14f4-47ae-b5dc-cc8f8aea5512)
+
 
 
 ### Modifiers
