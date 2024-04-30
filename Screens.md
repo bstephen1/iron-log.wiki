@@ -5,7 +5,7 @@ The session screen is where you log your exercises for the day. The screen is di
 
 ### Title area
 
-![Title area](https://github.com/bstephen1/iron-log/assets/17125707/9ec81590-5eec-4fbc-83ea-8d4d24d72d24)
+<img width="320" alt="title area" src="https://github.com/bstephen1/iron-log/assets/17125707/9ec81590-5eec-4fbc-83ea-8d4d24d72d24">
 
 The title area has the following features:
 * date selector: switch to a session on a different day. Previous sessions are marked with a badge icon. 
@@ -46,11 +46,16 @@ The history screen allows you to query your past session data to retrieve previo
 
 The filter fields determine which records are fetched. 
 
-![Query filter](https://github.com/bstephen1/iron-log/assets/17125707/363c2e40-73c3-4ce3-95f3-aff037c1f7b1)
+<img width="320" alt="query filter" src="https://github.com/bstephen1/iron-log/assets/17125707/363c2e40-73c3-4ce3-95f3-aff037c1f7b1">
 
 Modifier and Set type fields have additional filtering options that can be accessed via the hourglass buttons.
 
-![Modifier options](https://github.com/bstephen1/iron-log/assets/17125707/73dd2f6b-cba7-4453-ac9a-87f0a3701a5c)
+<img width="320" alt="modifier options" src="https://github.com/bstephen1/iron-log/assets/17125707/73dd2f6b-cba7-4453-ac9a-87f0a3701a5c">
+
+The date range can be selected as one of several preset ranges directly in the dropdown, such as "last 3 months", or a custom range. 
+
+<img width="320" alt="custom date" src="https://github.com/bstephen1/iron-log/assets/17125707/90391e30-94d1-4c71-9b4e-62790ea6a40d">
+
 
 ### History cards
 
@@ -60,7 +65,7 @@ In addition to the graph, history is displayed in the familiar card form. Like w
 
 ### Graph options
 
-![Graph options](https://github.com/bstephen1/iron-log/assets/17125707/fbb8a2e0-6a08-4073-9d70-cd02240f54e9)
+<img width="320" alt="graph options" src="https://github.com/bstephen1/iron-log/assets/17125707/fbb8a2e0-6a08-4073-9d70-cd02240f54e9">
 
 * Show bodyweight: bodyweight history is displayed on the graph along with any other record data. Defaults to on. Shows official weigh-ins only unless "use unofficial weigh-ins" is switched on.
 * Use unofficial weigh-ins: include unofficial weigh-ins with bodyweight data. Disabled if "show bodyweight" is off. 
