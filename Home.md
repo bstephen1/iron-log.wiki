@@ -102,7 +102,7 @@ Weigh-ins can be classified as either official or unofficial.
 
 ### Units
 
-Units can be stored per-exercise to override global defaults. Changing units for an exercise will only affect that exercise. 
+Units can be stored per-exercise to override global defaults. Changing units for an exercise will only affect that exercise. Changing units will automatically convert existing values to the new unit.
 
 <img width="320" alt="units" src="https://github.com/bstephen1/iron-log/assets/17125707/c60f1b04-de99-4b2a-9cb2-476388e9b09a">
 
