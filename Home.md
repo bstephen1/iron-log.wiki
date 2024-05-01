@@ -116,3 +116,10 @@ The rest timer can track rest time between sets, and the total session time. The
   * finish: stops timer and shows total session time (sum of all rest times combined)
 
 <img width="320" alt="rest timer" src="https://github.com/bstephen1/iron-log/assets/17125707/3772bf14-ebb4-406d-bdd5-ba7b1391c180">
+
+
+### Copy session
+
+When a session has no records, you can copy a previous session. 
+
+<img width="320" alt="copy session" src="https://github.com/bstephen1/iron-log/assets/17125707/dfc1cd81-6ac4-41b5-8703-17293e52c79a">
